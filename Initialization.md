@@ -9,6 +9,6 @@ These are the necessary properties that each service needs to start.
 
 ## Sensor service
 1. Subscriber
-2. Sensor message class (Class<? extends CommonSensorsMessage<?>>) this class has to override these methods: int getId(), double getTime() and T getValue();
+2. Sensor message class (Class<? extends CommonSensorsMessage<?>>) this class has to override these methods: <br> int getId();<br>double getTime();<br>T getValue();
 
 ## Moonlight service
