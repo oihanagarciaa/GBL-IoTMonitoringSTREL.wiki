@@ -6,5 +6,5 @@
 
 #### [Services](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware#runner-service)
 #### [Set up](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Initialization)
-#### [Client]()
+#### [Client](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Initialization#client)
 
