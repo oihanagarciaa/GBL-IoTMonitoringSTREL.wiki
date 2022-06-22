@@ -9,6 +9,7 @@ On the one hand, the developed middleware works as an integration tool, connects
 <br>
 
 # Services
+
 ## SOA Architecture
 SOA (Service Oriented Architecture) is an essential function for software evolution, development, and integration. The following diagram represents the architecture used to build this middleware. The services, data bus, and other components are represented below.
 
