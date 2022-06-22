@@ -4,7 +4,7 @@
 #### [Middleware](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware)
 # Services
 
-#### [SOA architecture](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware#soa-architecture)
+#### [SOA architecture](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware#services)
 #### [Set up](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Initialization)
 #### [Client]()
 
