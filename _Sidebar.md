@@ -1,13 +1,10 @@
 # Overview
 
-#### [Introduction](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/RUNTIME-VERIFICATION-FOR-SPATIO-TEMPORAL-PROPERTIES-OVER-IOT-NETWORKS)
-#### [Middleware]()
+#### [Introduction](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki)
+#### [Middleware](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware)
 # Services
-### [SOA architecture]()
-[Runner service]()
 
-[Sensor service]()
+#### [SOA architecture](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware#soa-architecture)
+#### [Set up](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Initialization)
+#### [Client]()
 
-[Moonlight service]()
-
-[Thingsboard service]()
