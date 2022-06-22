@@ -1,10 +1,10 @@
 # Overview
 
-#### [Introduction](wiki)
-#### [Middleware](wiki/Middleware)
+#### [Introduction](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki)
+#### [Middleware](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware)
 # Services
 
-#### [Services](wiki/Middleware#runner-service)
-#### [Set up](wiki/Initialization)
+#### [Services](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Middleware#runner-service)
+#### [Set up](https://github.com/oihanagarciaa/GBL-IoTMonitoringSTREL/wiki/Initialization)
 #### [Client]()
 
