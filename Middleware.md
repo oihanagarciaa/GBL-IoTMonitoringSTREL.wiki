@@ -8,8 +8,6 @@ The middleware is the main developed component in this project. Middleware is th
 On the one hand, the developed middleware works as an integration tool, connects external and internal applications, sharing and streaming data among the components and the services in an asynchronous way. On the other hand, the middleware can support runtime for the use cases of this project, working agilely across services and the internal components, making the middleware behave as a new application on its own.
 <br>
 
-# Services
-
 ## SOA Architecture
 SOA (Service Oriented Architecture) is an essential function for software evolution, development, and integration. The following diagram represents the architecture used to build this middleware. The services, data bus, and other components are represented below.
 
