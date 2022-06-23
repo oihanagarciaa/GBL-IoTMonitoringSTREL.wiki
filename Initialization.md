@@ -48,15 +48,7 @@ The runner service expects a JSON file with a services list. This is an example 
 			"serviceType": "moonlight",
 			"serviceId": "moonlightService",
 			"command": "stop",
-			"formula": "import dsl.* 
-
-			val temp = \"temperatura\" greaterThan 10 
-			val humidity = \"humidity\" lessThan 10 
-
-			val f1 = temp and (eventually(humidity) within interval(0, 1)) 
-			or somewhere(humidity) 
-
-			Specification.formula = f1"
+			"formula": "import dsl.* \nval temp = \"temperature\" greaterThan 10 \nval humidity = \"humidity\" lessThan 10 \nval f1 = temp and (eventually(humidity) within interval(0, 1)) or somewhere(humidity) \nSpecification.formula = f1"
 		},
 		{
 			"serviceId": "thingsboardService",
