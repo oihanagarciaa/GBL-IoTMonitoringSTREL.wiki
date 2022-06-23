@@ -95,6 +95,7 @@ String SETTINGS_BROKER = "tcp://stefanschupp.de:1883";
 String SETTINGS_TOPIC = "v1/board/runner";
 String SETTINGS_USERNAME = "oihana";
 String SETTINGS_PASSWORD = "22oihana22";
+
 ```
 
 This is for the conversion from the sensors message to a java class. The [sensor service](#sensor-service) requires it.
