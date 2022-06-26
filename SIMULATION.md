@@ -28,8 +28,8 @@
 			"connection": {
 				"type": "simulation",
 				"settings": {
-				"broker": "tcp://thingsboard.stefanschupp.de:1883",
-				"topic": "v1/board/runner"
+				"broker": "tcp://thingsboard.stefanschupp.de:1884",
+				"topic": "v1/devices/me/telemetry"
 				}
 			},
 			"devices": [
